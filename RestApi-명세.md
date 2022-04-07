@@ -8,7 +8,7 @@
 
 ### URL 별 필요 정보
 - POST /api/todo  
-  - userId, title, content, todoStatus
+  - userId, title, content, order, todoStatus
 
 | json key        | title | content | todo/ongoing/completed | order | userId |
 |-----------------|-------|---------|--------------------------|---------|---------|
