@@ -11,3 +11,7 @@
 | etc      | json key | value |
 |----------|---------|---------|
 | 사용자 id | userId | 1 |
+
+
+![1](https://user-images.githubusercontent.com/96989782/162228967-248c91e9-9d68-46b2-ae04-4e4b837a7eb5.PNG)
+
