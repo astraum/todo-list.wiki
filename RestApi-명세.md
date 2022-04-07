@@ -10,6 +10,6 @@
 - POST /api/todo  
   - userId, title, content, order, todoStatus
 
-| json key        | title | content | todo/ongoing/completed | order | userId |
+| json key        | subject | content | todo/ongoing/completed | order | userId |
 |-----------------|-------|---------|--------------------------|---------|---------|
 | description     |  제목 |  내용  | 해야할일/하고있는일/완료한일 |   순서   | 사용자id |
