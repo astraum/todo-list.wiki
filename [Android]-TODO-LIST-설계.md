@@ -1,4 +1,6 @@
-![위키](https://user-images.githubusercontent.com/95393311/162374930-4d4f24f8-30be-4a11-ad37-a37be69d34c3.JPG)
+
+![위키](https://user-images.githubusercontent.com/95393311/162375109-1eaa3994-5039-4667-b63a-3486cd04a84c.JPG)
+
 
 
 ## 설계에 대한 간략한 소개
