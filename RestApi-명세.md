@@ -12,6 +12,7 @@
 - POST /api/todo  
   - userId, title, content, status
   - PRG 패턴 결과 응답코드 : 200
+- POST 이후 GET /{user-id}/card/{id} 로 요청 : 쓰기 요청 결과 조회로직에는 사용자와 카드 정보 조회를 통해 데이터 무결성 확인 할 수 있다고 생각
 
 | json key        | subject | content | todo/ongoing/completed | order | userId |
 |-----------------|-------|---------|--------------------------|---------|---------|
