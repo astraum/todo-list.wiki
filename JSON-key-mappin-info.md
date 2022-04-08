@@ -14,5 +14,5 @@
 | 사용자 id | userId | 1 |
 
 
-![1](https://user-images.githubusercontent.com/96989782/162228967-248c91e9-9d68-46b2-ae04-4e4b837a7eb5.PNG)
+![1](https://user-images.githubusercontent.com/96989782/162347416-2693bd98-7dd9-4d8e-b2bf-11b34af6a452.PNG)
 
