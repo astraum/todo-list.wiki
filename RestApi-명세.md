@@ -9,7 +9,7 @@
 
 
 ### URL 별 필요 정보
-- GET /api/todo 
+- **GET /api/todo** 
   - Header에 "user"로 userId값을 담아 요청 합니다.
     - ex : "user" : 1
   - 응답 데이터 
@@ -23,7 +23,7 @@
 
 
 
-- POST /api/todo  
+- **POST /api/todo ** 
   - Request Body : userId, title, content, status
   - PRG 패턴 결과 응답코드 : 200
   - POST 이후 GET /card/{id} 로 redirect 요청
