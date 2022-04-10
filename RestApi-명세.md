@@ -2,17 +2,25 @@
 | URL                | 기능      |
 |--------------------|---------|
 | GET /api/todo     | todo/ongoing/completed 3개의 List 반환 |
-| GET /{user-id}/card/{id} | userId, id 해당 하는 카드 정보 반환 |
+| GET /card/{id}    | id 해당 하는 카드 정보 반환 |
 | POST /api/todo     | 새 카드 등록 |
 | PATCH /api/todo/{id} | 카드 수정하기 |
 | GET /api/todo/activity-record  | 나의 활동 기록 List 반환 |
 
 
 ### URL 별 필요 정보
+- GET /api/todo 
+  - Header에 "user"로 userId값을 담아 요청 합니다.
+    - ex : "user" : 1
+  - 응답 데이터 <br>
+![1](https://user-images.githubusercontent.com/96989782/162625404-f5487d8d-0955-4d6f-897e-b997a39425e0.PNG)
+
+
+
 - POST /api/todo  
   - userId, title, content, status
   - PRG 패턴 결과 응답코드 : 200
-- POST 이후 GET /{user-id}/card/{id} 로 redirect 요청
+  - POST 이후 GET /card/{id} 로 redirect 요청
 
 | json key        | subject | content | todo/ongoing/completed | order | userId |
 |-----------------|-------|---------|--------------------------|---------|---------|
