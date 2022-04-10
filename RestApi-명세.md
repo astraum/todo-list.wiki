@@ -23,7 +23,7 @@
 
 
 
-- **POST /api/todo ** 
+- **POST /api/todo** 
   - Request Body : userId, title, content, status
   - PRG 패턴 결과 응답코드 : 200
   - POST 이후 GET /card/{id} 로 redirect 요청
