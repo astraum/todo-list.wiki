@@ -15,6 +15,7 @@
   - 응답 데이터 
     - 각각의 data키 값을 통해 status 별 리스트 목록 반환
     - 각각의 status : todo, ongoing, completed
+    - 각 status 별 order 역순정렬로 반환
 
 <br>
 
@@ -23,7 +24,7 @@
 
 
 - POST /api/todo  
-  - userId, title, content, status
+  - Request Body : userId, title, content, status
   - PRG 패턴 결과 응답코드 : 200
   - POST 이후 GET /card/{id} 로 redirect 요청
 
