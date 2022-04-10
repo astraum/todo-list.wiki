@@ -12,7 +12,12 @@
 - GET /api/todo 
   - Header에 "user"로 userId값을 담아 요청 합니다.
     - ex : "user" : 1
-  - 응답 데이터 <br>
+  - 응답 데이터 
+    - 각각의 data키 값을 통해 status 별 리스트 목록 반환
+    - 각각의 status : todo, ongoing, completed
+
+<br>
+
 ![1](https://user-images.githubusercontent.com/96989782/162625404-f5487d8d-0955-4d6f-897e-b997a39425e0.PNG)
 
 
