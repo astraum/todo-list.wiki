@@ -5,6 +5,8 @@
 | GET /api/todo/card/{id}    | id 해당 하는 카드 정보 반환 |
 | POST /api/todo     | 새 카드 등록 |
 | PATCH /api/todo/card/{id} | 카드 수정하기 |
+| DELETE /api/todo/card/{id} | 카드 삭제하기 |
+| PATCH /api/todo/card/{id}/move | 카드 수정하기 |
 | GET /api/todo/my-activity-record  | 나의 활동 기록 List 반환 |
 
 
