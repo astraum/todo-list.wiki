@@ -7,7 +7,7 @@
 | PATCH /api/todo/card/{id} | 카드 수정하기 |
 | DELETE /api/todo/card/{id} | 카드 삭제하기 |
 | PATCH /api/todo/card/{id}/move | 카드 수정하기 |
-| GET /api/todo/my-activity-record  | 나의 활동 기록 List 반환 |
+| GET /api/todo/history  | 나의 활동 기록 List 반환 |
 
 
 ### URL 별 필요 정보
